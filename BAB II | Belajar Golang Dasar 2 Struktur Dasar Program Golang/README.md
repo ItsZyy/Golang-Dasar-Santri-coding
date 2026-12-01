@@ -10,11 +10,11 @@ Praktik pembelajaran mengenai struktur dasar program menggunakan bahasa pemrogra
 - Menjalankan program Golang.
 
 ### Source Code
-File: `02-struktur-program/main.go`
+File: `code/01-main.go`
 
 ### Hasil Praktik
 
-![Bukti Praktik](/screenshots/Gambar 2.1  Hello, Stempert.png)
+![Bukti Praktik](screenshot/01-hello-stempert.png)
 
 ### Referensi
 [Belajar Golang Dasar #2: Struktur Dasar Program Golang — SantriKoding](https://santrikoding.com/belajar-golang-dasar-2-struktur-dasar-program-golang)

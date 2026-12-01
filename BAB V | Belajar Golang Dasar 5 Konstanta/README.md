@@ -12,17 +12,17 @@ Praktik pembelajaran mengenai penggunaan konstanta dalam bahasa pemrograman Go (
 
 Setiap materi memiliki file source code masing-masing:
 
-- `tipeandnontipe.go`
-- `grup-konstanta.go`
-- `keyword-iota.go`
+- `01-tipeandnontipe.go`
+- `02-grup-konstanta.go`
+- `03-keyword-iota.go`
 
 ### Dokumentasi Praktik
 
 | No. | Materi | Screenshot |
 |---|---|---|
-| 1 | Typed and Untyped Constants | `tipeandnontipe.png` |
-| 2 | Group Constants | `grup-konstanta.png` |
-| 3 | Keyword iota | `keyword-iota.png` |
+| 1 | Typed and Untyped Constants | `01-tipeandnontipe.png` |
+| 2 | Group Constants | `02-grup-konstanta.png` |
+| 3 | Keyword iota | `03-keyword-iota.png` |
 
 ### Referensi
 

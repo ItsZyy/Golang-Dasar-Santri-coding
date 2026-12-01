@@ -10,7 +10,7 @@ Praktik pembelajaran Golang dasar berdasarkan tutorial SantriKoding.
 
 ## Source Code
 
-File: `main.go`
+File: `01-main.go`
 
 ```go
 package main
@@ -25,10 +25,10 @@ func main() {
 ## Hasil Praktik
 
 ### 1. Bukti Inisialisasi
-![Bukti Inisialisasi](screenshots/Gambar 1.1 inisialisasi.png)
+![Bukti Inisialisasi](screenshot/01-inisialisasi.png)
 
 ### 2. Hasil Program Hello Mars
-![Hello Mars](screenshots/Gambar 1.2 "Hello, Mars".png)
+![Hello Mars](screenshot/02-hello-mars.png)
 
 ## Referensi
 

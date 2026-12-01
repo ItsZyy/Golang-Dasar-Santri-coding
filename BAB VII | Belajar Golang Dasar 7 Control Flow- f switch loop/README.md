@@ -12,17 +12,17 @@ Praktik pembelajaran mengenai struktur alur kendali (control flow) dalam bahasa 
 
 Setiap materi memiliki file source code masing-masing:
 
-- `if-else-elseif.go`
-- `switch.go`
-- `for.go`
+- `01-if-else-elseif.go`
+- `02-switch.go`
+- `03-for.go`
 
 ### Dokumentasi Praktik
 
 | No. | Materi | Screenshot |
 |---|---|---|
-| 1 | If, Else, Else If | `if-else-elseif.png` |
-| 2 | Switch | `switch.png` |
-| 3 | For | `for.png` |
+| 1 | If, Else, Else If | `01-if-else-elseif.png` |
+| 2 | Switch | `02-switch.png` |
+| 3 | For | `03-for.png` |
 
 ### Referensi
 

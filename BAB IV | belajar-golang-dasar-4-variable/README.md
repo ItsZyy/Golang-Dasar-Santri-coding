@@ -12,17 +12,23 @@ Praktik pembelajaran mengenai penggunaan dan deklarasi variabel dalam bahasa pem
 
 ### Source Code
 
-Setiap materi memiliki file `main.go` masing-masing di dalam foldernya.
+Setiap materi memiliki file source code masing-masing:
+
+- `01-var.go`
+- `02-type-inference.go`
+- `03-short-declaration.go`
+- `04-multi-dec.go`
+- `05-out-of-func.go`
 
 ### Dokumentasi Praktik
 
 | No. | Materi | Screenshot |
 |---|---|---|
-| 1 | Multiple Declaration | `Gambar 4.4 multi-dec.png` |
-| 2 | Variable Outside Function | `Gambar 4.5 out-of-dec.png` |
-| 3 | Short Declaration | `Gambar 4.3 short-declaration.png` |
-| 4 | Type Inference | `Gambar 4.2 type-inference.png` |
-| 5 | Keyword var | `Gambar 4.1 Var.png` |
+| 1 | Multiple Declaration | `04-multi-dec.png` |
+| 2 | Variable Outside Function | `05-out-of-dec.png` |
+| 3 | Short Declaration | `03-short-declaration.png` |
+| 4 | Type Inference | `02-type-inference.png` |
+| 5 | Keyword var | `01-var.png` |
 
 ### Referensi
 

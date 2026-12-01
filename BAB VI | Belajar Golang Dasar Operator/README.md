@@ -12,17 +12,17 @@ Praktik pembelajaran mengenai penggunaan operator dalam bahasa pemrograman Go (G
 
 Setiap materi memiliki file source code masing-masing:
 
-- `aritmatika.go`
-- `perbandingan.go`
-- `logika.go`
+- `01-aritmatika.go`
+- `02-perbandingan.go`
+- `03-logika.go`
 
 ### Dokumentasi Praktik
 
 | No. | Materi | Screenshot |
 |---|---|---|
-| 1 | Operator Aritmatika | `aritmatika.png` |
-| 2 | Operator Perbandingan | `perbandingan.png` |
-| 3 | Operator Logika | `logika.png` |
+| 1 | Operator Aritmatika | `01-aritmatika.png` |
+| 2 | Operator Perbandingan | `02-perbandingan.png` |
+| 3 | Operator Logika | `03-logika.png` |
 
 ### Referensi
 

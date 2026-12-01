@@ -13,18 +13,25 @@ Praktik pembelajaran mengenai tipe data dasar dalam bahasa pemrograman Go (Golan
 
 ### Source Code
 
-Setiap materi memiliki file `main.go` masing-masing di dalam foldernya.
+Setiap materi memiliki file source code masing-masing:
+
+- `01-int.go`
+- `02-string.go`
+- `03-boolean.go`
+- `04-default.go`
+- `05-zero-value.go`
+- `06-konversi.go`
 
 ### Dokumentasi Praktik
 
 | No. | Materi | Screenshot |
 |---|---|---|
-| 1 | Integer (int) | `Gambar 3.1 Tipe Data Int` |
-| 2 | String | `Gambar 3.2 Tipe Data String.png` |
-| 3 | Boolean | `Gambar 3.3 Tipe Data Boolean.png` |
-| 4 | Tipe Data Default | `Gambar 3.4 Tipe Data Default(Deklarasi tanpa tipe).png` |
-| 5 | Zero Value | `Gambar 3.5 Tipe Data Zero Value.png` |
-| 6 | Konversi String | `Gambar 1.3.6 Konversi Tipe Data.png` |
+| 1 | Integer (int) | `01-tipe-data-int.png` |
+| 2 | String | `02-tipe-data-string.png` |
+| 3 | Boolean | `03-tipe-data-boolean.png` |
+| 4 | Tipe Data Default | `04-tipe-data-default-deklarasi-tanpa-tipe.png` |
+| 5 | Zero Value | `05-tipe-data-zero-value.png` |
+| 6 | Konversi String | `06-konversi-tipe-data.png` |
 
 ### Referensi
 
